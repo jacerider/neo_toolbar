@@ -860,10 +860,10 @@ class ToolbarItemElement implements RefinableCacheableDependencyInterface {
     // page's scheme either way: a site whose modal scheme differs had a
     // panel in one scheme around a title and tiles drawn in the other.
     $modal->setColorScheme('scheme--reset');
-    $modal->setHeaderColor('rgb(var(--color-base-950))');
-    $modal->setHeaderColorBg('rgb(var(--color-base-0))');
-    $modal->setContentColor('rgb(var(--color-base-950))');
-    $modal->setContentColorBg('rgb(var(--color-base-0))');
+    $modal->setHeaderColor('rgb(var(--color-neutral-950))');
+    $modal->setHeaderColorBg('rgb(var(--color-neutral-0))');
+    $modal->setContentColor('rgb(var(--color-neutral-950))');
+    $modal->setContentColorBg('rgb(var(--color-neutral-0))');
     // The page behind blurs under a light brand-tinted veil rather than going
     // near-black, so it stays in view as context. The toolbar renders outside
     // the blurred wrapper, so the frame the panel opened from stays sharp.
