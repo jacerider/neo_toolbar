@@ -21,6 +21,7 @@
     "jacerider/neo": "^1",
     "jacerider/neo_tooltip": "^1",
     "jacerider/neo_modal": "^1",
-    "jacerider/neo_image": "^1"
+    "jacerider/neo_image": "^1",
+    "jacerider/neo_color": "^2"
   }
 }
