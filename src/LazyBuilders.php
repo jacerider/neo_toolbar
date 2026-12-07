@@ -48,6 +48,10 @@ final class LazyBuilders implements TrustedCallbackInterface {
               [$toolbarId, $item->id(), $regionId, $isEditMode],
             ],
             '#create_placeholder' => TRUE,
+            // The region's items are sorted by #weight before the placeholder
+            // is replaced, so it has to carry the item's weight itself. Without
+            // it the item sorts as 0 and drops below its configured position.
+            '#weight' => $item->getWeight(),
           ];
         }
         else {
