@@ -262,8 +262,9 @@ final class ToolbarItemListBuilder extends ConfigEntityListBuilder implements Fo
         ]),
       ],
       '#weight' => -100,
-      '#prefix' => '<div>',
-      '#suffix' => '</div>',
+      // Shown in the region's summary, beside its title, so a region can be
+      // added to without opening it first.
+      '#neo_region' => 'legend_end',
     ];
 
     return $form;
